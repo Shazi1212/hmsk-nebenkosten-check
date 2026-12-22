@@ -4,6 +4,8 @@ Tenants in Germany get a utility statement (Nebenkostenabrechnung) every year an
 
 **Use it free:** https://hmsk.life/de/tools/nebenkosten-check/ (English: https://hmsk.life/tools/nebenkosten-check/)
 
+[![Nebenkosten Check: screenshot](https://hmsk.life/assets/images/tools/nebenkosten-check.png)](https://hmsk.life/tools/nebenkosten-check/)
+
 ## What it does
 
 - Deadlines under § 556 Abs. 3 BGB: billing period of at most 12 months; statement received by the end of the 12th
